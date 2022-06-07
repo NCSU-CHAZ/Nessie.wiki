@@ -5,8 +5,8 @@ Here are the available tutorials to make your personal watercraft a hydrographic
 The tutorials below are organized by topic and in the recommended order of completion. These pages are also available on the right side of the screen under the `Pages` sidebar
 
 ## Construction 🔧
-1. [SonTek ADCP and RTK mount](../wiki/1.-SonTek-ADCP-and-RTK mount)
-2. [Laptop dry bin](../wiki/2.-Laptop dry bin)
+1.[SonTek ADCP and RTK mount](../wiki/1.-SonTek-ADCP-and-RTK mount)
+2.[Laptop dry bin](../wiki/2.-Laptop dry bin)
 
 ## Setup 💻
 1. [Setting up the touch screen and software](../wiki/3.-Touch Screen)
