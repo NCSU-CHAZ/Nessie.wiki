@@ -6,7 +6,7 @@ The tutorials below are organized by topic and in the recommended order of compl
 
 ## Construction 🔧
 1. [SonTek ADCP and RTK mount](../wiki/1.-SonTek-ADCP-and-RTK-mount)
-2. [Laptop dry bin](../wiki/2.-Laptop-dry-bin)
+2. [Laptop & Dry bin](../wiki/2.-Laptop-&-Dry-bin)
 
 ## Setup 💻
 1. [Setting up the touch screen and software](../wiki/3.-Touch-screen)
