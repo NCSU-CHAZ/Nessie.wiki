@@ -11,4 +11,8 @@ The tutorials below are organized by topic and in the recommended order of compl
 ## Setup 💻
 1. [Setting up the touch screen and software](../wiki/3.-Touch-screen)
 
+## HydroSurveyor/HYPACK M9 Connection
+1. [HydroSurveyor Software Instrument Connection]()
+2. [HYPACK Instrument Connection]()
+
 ## Surveying 🌊
