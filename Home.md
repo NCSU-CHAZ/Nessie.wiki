@@ -13,6 +13,6 @@ The tutorials below are organized by topic and in the recommended order of compl
 
 ## HydroSurveyor/HYPACK M9 Connection
 1. [HydroSurveyor Software Instrument Connection](https://github.com/NCSU-CHAZ/BYO-Hydrographic-RV/wiki/4a.-HydroSurveyor-M9-Connection)
-2. [HYPACK Instrument Connection](https://github.com/NCSU-CHAZ/BYO-Hydrographic-RV.wiki.git)
+2. [HYPACK Instrument Connection](https://github.com/NCSU-CHAZ/BYO-Hydrographic-RV/wiki/4b.-HYPACK-M9-Connection)
 
 ## Surveying 🌊
